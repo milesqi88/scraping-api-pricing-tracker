@@ -152,13 +152,29 @@ def short_date(iso: str | None) -> str:
     return iso[:10]
 
 
+def chart_label(provider_name: str, product_name: str) -> str:
+    label = display_title(provider_name, product_name)
+    for suffix in (
+        " (BaaS, BrowserQL, REST APIs)",
+        " (Universal Scraper API)",
+        " (Scraping Browser)",
+    ):
+        if label.endswith(suffix):
+            label = label[: -len(suffix)]
+    if label == "Bright Data Browser API":
+        return "Bright Data Scraping Browser"
+    if label == "Hyperbrowser Cloud Browsers & Web API":
+        return "Hyperbrowser Cloud Browsers"
+    return label
+
+
 def generate_500k_svg(est_500k: dict[str, Any], checked_date: str) -> str:
     """Render a clean, high-contrast dark SVG horizontal bar chart for 500K pages/mo."""
     rows: list[tuple[str, float, str, str]] = []
     for e in est_500k["estimates"]:
         if not e.get("feasible") or not e.get("expected"):
             continue
-        label = display_title(e["provider_name"], e["product_name"])
+        label = chart_label(e["provider_name"], e["product_name"])
         cost = float(e["expected"]["monthly_cost_usd"])
         cat = e["category"]
         if cat == "browser_api":
@@ -261,7 +277,7 @@ def generate_500k_svg(est_500k: dict[str, Any], checked_date: str) -> str:
         )
         parts.append(
             f'  <text x="{left_pad + bar_w + 10:.1f}" y="{y + 18}" fill="#f8fafc" '
-            'font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" '
+            "font-family=\"'Cascadia Mono',Consolas,SFMono-Regular,Menlo,monospace\" font-size=\"13\" "
             f'font-weight="700">{escape(fmt_usd(cost))}/mo</text>'
         )
         parts.append(
@@ -277,7 +293,7 @@ def generate_500k_svg(est_500k: dict[str, Any], checked_date: str) -> str:
     )
     parts.append(
         f'  <text x="{width - 40}" y="{footer_y}" text-anchor="end" fill="#2fe0c0" '
-        'font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12.5">'
+        "font-family=\"'Cascadia Mono',Consolas,SFMono-Regular,Menlo,monospace\" font-size=\"12.5\">"
         "Engine v" + escape(est_500k.get("engine_version", "0.3.0")) + "</text>"
     )
     parts.append("</svg>")
