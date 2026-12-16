@@ -1,0 +1,20 @@
+provider,product,display_name,category,billing_model,feasible,plan_name,low_usd,expected_usd,high_usd,cost_per_1k_pages_usd
+jina,reader,Jina AI Reader API,scraping_api,token,True,1B Tokens Pack,50.0,50.0,50.0,0.1
+decodo,web-data-api,Decodo Web Data API,scraping_api,per_successful_request,True,$99 Plan,222.0,243.0,249.0,0.486
+scrapingbee,web-scraping-api,ScrapingBee Web Scraping API,scraping_api,credit,True,Business,249.0,249.0,599.0,0.498
+zyte,zyte-api,Zyte API,scraping_api,per_successful_request,True,$200 monthly commitment,200.0,338.63,520.65,0.6773
+firecrawl,api,Firecrawl API,scraping_api,credit,True,Growth,399.0,399.0,399.0,0.798
+scraperapi,scraping-api,ScraperAPI,scraping_api,credit,True,Scaling,475.0,475.0,975.0,0.95
+oxylabs,web-scraper-api,Oxylabs Web API /Scrape,scraping_api,per_successful_request,True,Basic,500.0,500.0,500.0,1.0
+scrapfly,web-scraping-api,Scrapfly Web Scraping API,scraping_api,credit,True,Enterprise,430.0,500.0,608.0,1.0
+bright-data,web-unlocker,Bright Data Web Unlocker API,web_unlocker,per_successful_request,True,Scale $499,651.1,651.1,651.1,1.3022
+apify,platform,Apify Platform,scraping_platform,compute_unit,True,Scale,522.89,738.92,999.0,1.4778
+zenrows,fetch,ZenRows Fetch (Universal Scraper API),scraping_api,credit,True,Scale S2,749.0,749.0,749.0,1.498
+oxylabs,web-unblocker,Oxylabs Web Unblocker,web_unlocker,bandwidth,True,Flexible,1152.0,1152.0,1152.0,2.304
+steel,browser-api,Steel Browser API,browser_api,browser_time,True,Scale,1006.82,1430.76,2117.17,2.8615
+browserbase,cloud-browsers,Browserbase Cloud Browsers,browser_api,browser_time,True,Startup,1379.3,2083.83,3225.01,4.1677
+hyperbrowser,platform,Hyperbrowser Cloud Browsers & Web API,browser_api,browser_time,True,Scale,1380.3,2084.83,3226.01,4.1697
+browserless,browser-cloud,"Browserless Cloud (BaaS, BrowserQL, REST APIs)",browser_api,browser_time,True,Scale,1636.6,2298.39,3363.64,4.5968
+bright-data,scraping-browser,Bright Data Browser API (Scraping Browser),browser_api,bandwidth,True,"Scale $1,999",3096.78,3229.81,3413.09,6.4596
+self-hosted,playwright-infra-only,Self-hosted Playwright / Crawlee (Infra only),diy_baseline,infra_only,True,3 nodes + 258.06 GB proxy,798.88,1426.82,2455.25,2.8536
+self-hosted,playwright-all-in-tco,Self-hosted Playwright / Crawlee (All-in TCO),diy_baseline,all_in_tco,True,Infra + 8.0h/mo maint,1098.88,2026.82,3655.25,4.0536

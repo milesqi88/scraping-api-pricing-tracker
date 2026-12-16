@@ -1,0 +1,314 @@
+{
+  "providers": [
+    {
+      "slug": "apify",
+      "name": "Apify",
+      "website_url": "https://apify.com/",
+      "products": [
+        {
+          "slug": "platform",
+          "name": "Apify Platform",
+          "category": "scraping_platform",
+          "billing_model": "compute_unit",
+          "plan_count": 5,
+          "lowest_paid_plan_usd": 19.0,
+          "pay_as_you_go": false,
+          "free_plan": true
+        }
+      ],
+      "last_verified_at": "2026-12-15T06:10:04.247507Z",
+      "freshness": "recent"
+    },
+    {
+      "slug": "bright-data",
+      "name": "Bright Data",
+      "website_url": "https://brightdata.com/",
+      "products": [
+        {
+          "slug": "scraping-browser",
+          "name": "Browser API (Scraping Browser)",
+          "category": "browser_api",
+          "billing_model": "bandwidth",
+          "plan_count": 5,
+          "lowest_paid_plan_usd": 499.0,
+          "pay_as_you_go": true,
+          "free_plan": false
+        },
+        {
+          "slug": "web-unlocker",
+          "name": "Web Unlocker API",
+          "category": "web_unlocker",
+          "billing_model": "per_successful_request",
+          "plan_count": 5,
+          "lowest_paid_plan_usd": 499.0,
+          "pay_as_you_go": true,
+          "free_plan": false
+        }
+      ],
+      "last_verified_at": "2026-12-16T06:10:04.400149Z",
+      "freshness": "fresh"
+    },
+    {
+      "slug": "browserbase",
+      "name": "Browserbase",
+      "website_url": "https://www.browserbase.com/",
+      "products": [
+        {
+          "slug": "cloud-browsers",
+          "name": "Cloud Browsers",
+          "category": "browser_api",
+          "billing_model": "browser_time",
+          "plan_count": 4,
+          "lowest_paid_plan_usd": 20.0,
+          "pay_as_you_go": false,
+          "free_plan": true
+        }
+      ],
+      "last_verified_at": "2026-12-16T08:00:00Z",
+      "freshness": "fresh"
+    },
+    {
+      "slug": "browserless",
+      "name": "Browserless",
+      "website_url": "https://www.browserless.io/",
+      "products": [
+        {
+          "slug": "browser-cloud",
+          "name": "Browserless Cloud (BaaS, BrowserQL, REST APIs)",
+          "category": "browser_api",
+          "billing_model": "browser_time",
+          "plan_count": 5,
+          "lowest_paid_plan_usd": 35.0,
+          "pay_as_you_go": false,
+          "free_plan": true
+        }
+      ],
+      "last_verified_at": "2026-12-16T06:10:04.400149Z",
+      "freshness": "fresh"
+    },
+    {
+      "slug": "decodo",
+      "name": "Decodo",
+      "website_url": "https://decodo.com/",
+      "products": [
+        {
+          "slug": "web-data-api",
+          "name": "Web Data API",
+          "category": "scraping_api",
+          "billing_model": "per_successful_request",
+          "plan_count": 9,
+          "lowest_paid_plan_usd": 19.0,
+          "pay_as_you_go": false,
+          "free_plan": true
+        }
+      ],
+      "last_verified_at": "2026-12-16T08:00:00Z",
+      "freshness": "fresh"
+    },
+    {
+      "slug": "firecrawl",
+      "name": "Firecrawl",
+      "website_url": "https://www.firecrawl.dev/",
+      "products": [
+        {
+          "slug": "api",
+          "name": "Firecrawl API",
+          "category": "scraping_api",
+          "billing_model": "credit",
+          "plan_count": 6,
+          "lowest_paid_plan_usd": 19.0,
+          "pay_as_you_go": false,
+          "free_plan": true
+        }
+      ],
+      "last_verified_at": "2026-12-16T06:10:04.400149Z",
+      "freshness": "fresh"
+    },
+    {
+      "slug": "hyperbrowser",
+      "name": "Hyperbrowser",
+      "website_url": "https://www.hyperbrowser.ai/",
+      "products": [
+        {
+          "slug": "platform",
+          "name": "Cloud Browsers & Web API",
+          "category": "browser_api",
+          "billing_model": "browser_time",
+          "plan_count": 4,
+          "lowest_paid_plan_usd": 30.0,
+          "pay_as_you_go": false,
+          "free_plan": true
+        }
+      ],
+      "last_verified_at": "2026-12-16T08:00:00Z",
+      "freshness": "fresh"
+    },
+    {
+      "slug": "jina",
+      "name": "Jina AI",
+      "website_url": "https://jina.ai/",
+      "products": [
+        {
+          "slug": "reader",
+          "name": "Reader API",
+          "category": "scraping_api",
+          "billing_model": "token",
+          "plan_count": 4,
+          "lowest_paid_plan_usd": 50.0,
+          "pay_as_you_go": true,
+          "free_plan": true
+        }
+      ],
+      "last_verified_at": "2026-12-16T08:00:00Z",
+      "freshness": "fresh"
+    },
+    {
+      "slug": "oxylabs",
+      "name": "Oxylabs",
+      "website_url": "https://oxylabs.io/",
+      "products": [
+        {
+          "slug": "web-scraper-api",
+          "name": "Web API /Scrape",
+          "category": "scraping_api",
+          "billing_model": "per_successful_request",
+          "plan_count": 4,
+          "lowest_paid_plan_usd": 15.0,
+          "pay_as_you_go": false,
+          "free_plan": false
+        },
+        {
+          "slug": "web-unblocker",
+          "name": "Web Unblocker",
+          "category": "web_unlocker",
+          "billing_model": "bandwidth",
+          "plan_count": 4,
+          "lowest_paid_plan_usd": 15.0,
+          "pay_as_you_go": false,
+          "free_plan": false
+        }
+      ],
+      "last_verified_at": "2026-12-16T06:10:04.400149Z",
+      "freshness": "fresh"
+    },
+    {
+      "slug": "scraperapi",
+      "name": "ScraperAPI",
+      "website_url": "https://www.scraperapi.com/",
+      "products": [
+        {
+          "slug": "scraping-api",
+          "name": "ScraperAPI",
+          "category": "scraping_api",
+          "billing_model": "credit",
+          "plan_count": 7,
+          "lowest_paid_plan_usd": 49.0,
+          "pay_as_you_go": false,
+          "free_plan": false
+        }
+      ],
+      "last_verified_at": "2026-12-16T06:10:04.400149Z",
+      "freshness": "fresh"
+    },
+    {
+      "slug": "scrapfly",
+      "name": "Scrapfly",
+      "website_url": "https://scrapfly.io/",
+      "products": [
+        {
+          "slug": "web-scraping-api",
+          "name": "Web Scraping API",
+          "category": "scraping_api",
+          "billing_model": "credit",
+          "plan_count": 6,
+          "lowest_paid_plan_usd": 30.0,
+          "pay_as_you_go": false,
+          "free_plan": true
+        }
+      ],
+      "last_verified_at": "2026-12-16T06:10:04.400149Z",
+      "freshness": "fresh"
+    },
+    {
+      "slug": "scrapingbee",
+      "name": "ScrapingBee",
+      "website_url": "https://www.scrapingbee.com/",
+      "products": [
+        {
+          "slug": "web-scraping-api",
+          "name": "Web Scraping API",
+          "category": "scraping_api",
+          "billing_model": "credit",
+          "plan_count": 10,
+          "lowest_paid_plan_usd": 19.0,
+          "pay_as_you_go": false,
+          "free_plan": false
+        }
+      ],
+      "last_verified_at": "2026-12-16T06:10:04.400149Z",
+      "freshness": "fresh"
+    },
+    {
+      "slug": "steel",
+      "name": "Steel",
+      "website_url": "https://steel.dev/",
+      "products": [
+        {
+          "slug": "browser-api",
+          "name": "Browser API",
+          "category": "browser_api",
+          "billing_model": "browser_time",
+          "plan_count": 3,
+          "lowest_paid_plan_usd": 250.0,
+          "pay_as_you_go": false,
+          "free_plan": true
+        }
+      ],
+      "last_verified_at": "2026-12-16T08:00:00Z",
+      "freshness": "fresh"
+    },
+    {
+      "slug": "zenrows",
+      "name": "ZenRows",
+      "website_url": "https://www.zenrows.com/",
+      "products": [
+        {
+          "slug": "fetch",
+          "name": "Fetch (Universal Scraper API)",
+          "category": "scraping_api",
+          "billing_model": "credit",
+          "plan_count": 16,
+          "lowest_paid_plan_usd": 5.0,
+          "pay_as_you_go": true,
+          "free_plan": false
+        }
+      ],
+      "last_verified_at": "2026-12-16T06:10:04.400149Z",
+      "freshness": "fresh"
+    },
+    {
+      "slug": "zyte",
+      "name": "Zyte",
+      "website_url": "https://www.zyte.com/",
+      "products": [
+        {
+          "slug": "zyte-api",
+          "name": "Zyte API",
+          "category": "scraping_api",
+          "billing_model": "per_successful_request",
+          "plan_count": 6,
+          "lowest_paid_plan_usd": 100.0,
+          "pay_as_you_go": true,
+          "free_plan": false
+        }
+      ],
+      "last_verified_at": "2026-12-16T06:10:04.400149Z",
+      "freshness": "fresh"
+    }
+  ],
+  "meta": {
+    "data_checked_at": "2026-12-15T06:10:04.247507Z",
+    "freshness": "recent",
+    "schema_version": "1.0"
+  }
+}

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="846" viewBox="0 0 1200 846" role="img" aria-label="500,000 pages/month scraping cost across 17 products and self-hosted Playwright">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#08101b"/>
+      <stop offset="100%" stop-color="#0f1e33"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="846" rx="18" fill="url(#bg)"/>
+  <text x="40" y="48" fill="#f8fafc" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26" font-weight="800">500,000 Pages / Month — Scraping API vs Cloud Browser vs DIY Playwright</text>
+  <text x="40" y="76" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14">Workload: 20% JS rendering · medium anti-bot · US targeting · 40 concurrent · monthly billing · Verified 2026-12-15</text>
+  <g font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" fill="#cbd5e1">
+    <rect x="40" y="94" width="12" height="12" rx="3" fill="#2fe0c0"/><text x="58" y="105">Managed Scraping API / Unlocker</text>
+    <rect x="285" y="94" width="12" height="12" rx="3" fill="#818cf8"/><text x="303" y="105">Cloud Browser</text>
+    <rect x="425" y="94" width="12" height="12" rx="3" fill="#38bdf8"/><text x="443" y="105">Scraping Platform</text>
+    <rect x="585" y="94" width="12" height="12" rx="3" fill="#f59e0b"/><text x="603" y="105">DIY Infra Only</text>
+    <rect x="720" y="94" width="12" height="12" rx="3" fill="#fb7185"/><text x="738" y="105">DIY All-in TCO</text>
+  </g>
+  <text x="296" y="144" text-anchor="end" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">Jina AI Reader API</text>
+  <rect x="310" y="130" width="9.8" height="20" rx="5" fill="#2fe0c0" fill-opacity="0.92"/>
+  <text x="329.8" y="144" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$50/mo</text>
+  <text x="1160" y="144" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">1B Tokens Pack</text>
+  <rect x="32" y="156" width="1136" height="34" rx="6" fill="rgba(255,255,255,0.025)"/>
+  <text x="296" y="178" text-anchor="end" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">Decodo Web Data API</text>
+  <rect x="310" y="164" width="47.4" height="20" rx="5" fill="#2fe0c0" fill-opacity="0.92"/>
+  <text x="367.4" y="178" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$243/mo</text>
+  <text x="1160" y="178" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">$99 Plan</text>
+  <text x="296" y="212" text-anchor="end" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">ScrapingBee Web Scraping API</text>
+  <rect x="310" y="198" width="48.6" height="20" rx="5" fill="#2fe0c0" fill-opacity="0.92"/>
+  <text x="368.6" y="212" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$249/mo</text>
+  <text x="1160" y="212" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">Business</text>
+  <rect x="32" y="224" width="1136" height="34" rx="6" fill="rgba(255,255,255,0.025)"/>
+  <text x="296" y="246" text-anchor="end" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">Zyte API</text>
+  <rect x="310" y="232" width="66.1" height="20" rx="5" fill="#2fe0c0" fill-opacity="0.92"/>
+  <text x="386.1" y="246" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$339/mo</text>
+  <text x="1160" y="246" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">$200 monthly commitment</text>
+  <text x="296" y="280" text-anchor="end" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">Firecrawl API</text>
+  <rect x="310" y="266" width="77.8" height="20" rx="5" fill="#2fe0c0" fill-opacity="0.92"/>
+  <text x="397.8" y="280" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$399/mo</text>
+  <text x="1160" y="280" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">Growth</text>
+  <rect x="32" y="292" width="1136" height="34" rx="6" fill="rgba(255,255,255,0.025)"/>
+  <text x="296" y="314" text-anchor="end" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">ScraperAPI</text>
+  <rect x="310" y="300" width="92.7" height="20" rx="5" fill="#2fe0c0" fill-opacity="0.92"/>
+  <text x="412.7" y="314" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$475/mo</text>
+  <text x="1160" y="314" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">Scaling</text>
+  <text x="296" y="348" text-anchor="end" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">Oxylabs Web API /Scrape</text>
+  <rect x="310" y="334" width="97.5" height="20" rx="5" fill="#2fe0c0" fill-opacity="0.92"/>
+  <text x="417.5" y="348" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$500/mo</text>
+  <text x="1160" y="348" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">Basic</text>
+  <rect x="32" y="360" width="1136" height="34" rx="6" fill="rgba(255,255,255,0.025)"/>
+  <text x="296" y="382" text-anchor="end" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">Scrapfly Web Scraping API</text>
+  <rect x="310" y="368" width="97.5" height="20" rx="5" fill="#2fe0c0" fill-opacity="0.92"/>
+  <text x="417.5" y="382" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$500/mo</text>
+  <text x="1160" y="382" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">Enterprise</text>
+  <text x="296" y="416" text-anchor="end" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">Bright Data Web Unlocker API</text>
+  <rect x="310" y="402" width="127.0" height="20" rx="5" fill="#2fe0c0" fill-opacity="0.92"/>
+  <text x="447.0" y="416" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$651/mo</text>
+  <text x="1160" y="416" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">Scale $499</text>
+  <rect x="32" y="428" width="1136" height="34" rx="6" fill="rgba(255,255,255,0.025)"/>
+  <text x="296" y="450" text-anchor="end" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">Apify Platform</text>
+  <rect x="310" y="436" width="144.1" height="20" rx="5" fill="#38bdf8" fill-opacity="0.92"/>
+  <text x="464.1" y="450" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$739/mo</text>
+  <text x="1160" y="450" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">Scale</text>
+  <text x="296" y="484" text-anchor="end" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">ZenRows Fetch (Universal Scraper API)</text>
+  <rect x="310" y="470" width="146.1" height="20" rx="5" fill="#2fe0c0" fill-opacity="0.92"/>
+  <text x="466.1" y="484" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$749/mo</text>
+  <text x="1160" y="484" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">Scale S2</text>
+  <rect x="32" y="496" width="1136" height="34" rx="6" fill="rgba(255,255,255,0.025)"/>
+  <text x="296" y="518" text-anchor="end" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">Oxylabs Web Unblocker</text>
+  <rect x="310" y="504" width="224.7" height="20" rx="5" fill="#2fe0c0" fill-opacity="0.92"/>
+  <text x="544.7" y="518" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$1,152/mo</text>
+  <text x="1160" y="518" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">Flexible</text>
+  <text x="296" y="552" text-anchor="end" fill="#fef3c7" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="700">Self-hosted Playwright (infra only)</text>
+  <rect x="310" y="538" width="278.3" height="20" rx="5" fill="#f59e0b" fill-opacity="0.92"/>
+  <text x="598.3" y="552" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$1,427/mo</text>
+  <text x="1160" y="552" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">3 nodes + 258 GB proxy</text>
+  <rect x="32" y="564" width="1136" height="34" rx="6" fill="rgba(255,255,255,0.025)"/>
+  <text x="296" y="586" text-anchor="end" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">Steel Browser API</text>
+  <rect x="310" y="572" width="279.1" height="20" rx="5" fill="#818cf8" fill-opacity="0.92"/>
+  <text x="599.1" y="586" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$1,431/mo</text>
+  <text x="1160" y="586" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">Scale</text>
+  <text x="296" y="620" text-anchor="end" fill="#fef3c7" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="700">Self-hosted Playwright (all-in TCO)</text>
+  <rect x="310" y="606" width="395.3" height="20" rx="5" fill="#fb7185" fill-opacity="0.92"/>
+  <text x="715.3" y="620" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$2,027/mo</text>
+  <text x="1160" y="620" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">incl. 8.0h/mo maint @ $75/hr</text>
+  <rect x="32" y="632" width="1136" height="34" rx="6" fill="rgba(255,255,255,0.025)"/>
+  <text x="296" y="654" text-anchor="end" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">Browserbase Cloud Browsers</text>
+  <rect x="310" y="640" width="406.5" height="20" rx="5" fill="#818cf8" fill-opacity="0.92"/>
+  <text x="726.5" y="654" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$2,084/mo</text>
+  <text x="1160" y="654" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">Startup</text>
+  <text x="296" y="688" text-anchor="end" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">Hyperbrowser Cloud Browsers &amp; Web API</text>
+  <rect x="310" y="674" width="406.7" height="20" rx="5" fill="#818cf8" fill-opacity="0.92"/>
+  <text x="726.7" y="688" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$2,085/mo</text>
+  <text x="1160" y="688" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">Scale</text>
+  <rect x="32" y="700" width="1136" height="34" rx="6" fill="rgba(255,255,255,0.025)"/>
+  <text x="296" y="722" text-anchor="end" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">Browserless Cloud (BaaS, BrowserQL, REST APIs)</text>
+  <rect x="310" y="708" width="448.3" height="20" rx="5" fill="#818cf8" fill-opacity="0.92"/>
+  <text x="768.3" y="722" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$2,298/mo</text>
+  <text x="1160" y="722" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">Scale</text>
+  <text x="296" y="756" text-anchor="end" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="500">Bright Data Browser API (Scraping Browser)</text>
+  <rect x="310" y="742" width="630.0" height="20" rx="5" fill="#818cf8" fill-opacity="0.92"/>
+  <text x="950.0" y="756" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">$3,230/mo</text>
+  <text x="1160" y="756" text-anchor="end" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">Scale $1,999</text>
+  <text x="40" y="820" fill="#64748b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5">Source: ScrapeSelect (https://scrapeselect.com) · Independent, evidence-backed pricing tracker · MIT dataset</text>
+  <text x="1160" y="820" text-anchor="end" fill="#2fe0c0" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12.5">Engine v0.3.0</text>
+</svg>
